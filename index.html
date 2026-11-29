@@ -1,263 +1,205 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        <title>My portfolio website</title>
-         
-        
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <link  href= "style.css" rel="stylesheet" >
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
 
-    </head>
-    <body>
-        <header class="header">
-                    
-                    <a href="#" class="logo">Afza.</a>
-                    <i class="fa-solid fa-bars" id="menu-bar"></i>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <a href="#home" class="logo">Afza.</a>
+        <i class="fa-solid fa-bars" id="menu-bar"></i>
 
-            
-            <nav class="navbar">
-                <a href="#Home"class="active">Home</a>
-                <a href="#Resume">Resume</a>
-                <a href="# portfolio">portfolio</a>
-                <a href="#blog">Blog</a>
-                <a href="#contact">contact</a>
-            </nav>
-        </header>
-        <section class="content">
-            <div class="right-content">
-                <h3>Hi There!</h3>
-                <h1 >I am Afsath Jamal</h1>
-                <h2>I'm WEB DEVELOPER</h2>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#resume">Resume</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="content" id="home">
+        <div class="right-content">
+            <h3>Hi There!</h3>
+            <h1>I am Afsath Jamal</h1>
+            <h2>I'm a Web Developer</h2>
             <div class="contact">
-                <button class="button">Download CV</button>
+                <button class="button" type="button">Download CV</button>
                 <div class="ct-btn">
-                <a href="#" > <i class="fa-brands fa-whatsapp"></i></a>
-                <a href="#"><i class="fa-solid fa-envelope"></i></a>
-                <a href="#"><i class="fa-solid fa-phone"></i> </a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                   </div>
+                    <a href="https://wa.me/919526701576" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:afsathjdeveloper@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+919526701576" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                 </div>
-                 
-              </div>
+            </div>
+        </div>
 
-        
-
-            <div class="home-img">
-            
-               <div class="left-content">
+        <div class="home-img">
+            <div class="left-content">
                 <div class="img-item">
-                <img src="afsa.jpg"alt="image" >
+                    <img src="afsa.jpg" alt="Afsath Jamal">
                 </div>
-                 </div>
             </div>
-          </section>
-        
-    
-        <section class="services">
-            <h1 class="heading"> my <span>services</span></h1>
-            <div class="service-boxes">
-            
+        </div>
+    </section>
+
+    <section class="services" id="portfolio">
+        <h1 class="heading">My <span>Services</span></h1>
+        <div class="service-boxes">
             <div class="service-container">
-                  <div class="icon">
+                <div class="icon">
                     <i class="fa-solid fa-code"></i>
-                   <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
-                  </div>
-                <h3>Web development</h3>
-                <p> I build responsive and interctive websites using HTML,CSS,Javascript and React. see more...</p>
+                    <a href="#contact" aria-label="Contact me"><i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+                <h3>Web Development</h3>
+                <p>I build responsive and interactive websites using HTML, CSS, JavaScript, and React.</p>
             </div>
-              
-            
-            
-           <div class="service-container">
-                  <div class="icon">
+
+            <div class="service-container">
+                <div class="icon">
                     <i class="fa-regular fa-circle-play"></i>
-                   <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
-                  </div>
+                    <a href="#contact" aria-label="Contact me"><i class="fa-solid fa-arrow-left"></i></a>
+                </div>
                 <h3>Video Editing</h3>
-                <p> i edit promotional and cretive videos using tools like capcut,vn.see more...</p>
+                <p>I edit promotional and creative videos using tools like CapCut and VN.</p>
             </div>
-           <div class="service-container">
-                  <div class="icon">
-                    
+
+            <div class="service-container">
+                <div class="icon">
                     <i class="fa-solid fa-paintbrush"></i>
-                   <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
-                  </div>
+                    <a href="#contact" aria-label="Contact me"><i class="fa-solid fa-arrow-left"></i></a>
+                </div>
                 <h3>UI/UX Design</h3>
-                <p> i craft intuitive and visually appealing user interfaces that enhancce the user experiance.see more...</p>
+                <p>I craft intuitive and visually appealing user interfaces that enhance the user experience.</p>
             </div>
-            </div>
-          </section>
-           
-          
-            <section class="resume-active">
-              <div class="resume-container">
-                <div class="resume-box">
-                  <h2>why hire me</h2>
-                  <p> I am front-end developer</p>
-                  <button class="resume-btn active "> Experience</button>
-                  <button class="resume-btn "> Education</button>
-                  <button class="resume-btn"> Skill</button>
-                  <button class="resume-btn"> About me</button>
-                </div>
-                <div class="resume-box">
-                  <div class="resume-detail experience active">
-                    <h2 class="heading">my <span>Experience</span></h2>
-                    <p class="desc"> As a beginner in web web development, I am currently real-world projects aa part of my
-                      MERN STACK develper cource at Bridgeon . I have hands-on experience working HTML,CSS,javascript,Raect, NOdejs,and mongoDb.Through self-practice guided learning,
-                      I have created responsive websites,simple CRUD applications,and poertfolio pages to strengthen my skills.
-                   </div>
-                   
-                   <div class="resume-detail education">
-                    <h2 class="heading"> my <span>Education</span></h2>
-                    <p class="desc"> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ullam tenetur tempore perferendis quod magnam labore, deserunt cupiditate id quo eum assumenda minus totam provident. Itaque perspiciatis natus porro dolor consequatur. 
-                    </p>
-                    <div class="resume-list">
-                      <div class="resume-item">
-                        <h3>Mern Stack Development</h3>
-                        <p class="year">2025</p>
-                        <p class="componey" > Bridgeon (now) </p>
-                      </div>
-                    </div>
-                    <div class="resume-list">
-                      <div class="resume-item">
-                        <h3>Basic Coding</h3>
-                        <p class="year">2024-2025</p>
-                        <p class="componey"> Online Platform</p>
-                      </div>
-                   </div>
-                   <div class="resume-list">
-                      <div class="resume-item">
-                        <h3>BA Economics</h3>
-                        <p class="year">2019-2022</p>
-                        <p class="componey"> Calicut University</p>
-                      </div>
-                   </div>
-                   </div>
-                    
-                  <div class="resume-detail skills">
-                    <h2 class="heading">my <span>skills</span></h2>
-                    <p class="desc"></p>
-                    <div class="resume-list">
+        </div>
+    </section>
 
-                      <div class="resume-item">
-                        <i class="fa-brands fa-html5"></i>
-                      <span>HTML</span>
-                      </div>
-                      <div class="resume-item">
-                        <i class="fa-brands fa-css"></i>
-                      <span>CSS</span>
-                      </div>
-                      <div class="resume-item">
-                        <i class="fa-brands fa-js"></i>
-                      <span> JAVASCRIPT</span>
-                      </div>
+    <section class="resume-active" id="resume">
+        <div class="resume-container">
+            <div class="resume-box">
+                <h2>Why Hire Me</h2>
+                <p>I am a front-end developer.</p>
+                <button class="resume-btn active" type="button">Experience</button>
+                <button class="resume-btn" type="button">Education</button>
+                <button class="resume-btn" type="button">Skills</button>
+                <button class="resume-btn" type="button">About Me</button>
+            </div>
+
+            <div class="resume-box">
+                <div class="resume-detail experience active">
+                    <h2 class="heading">My <span>Experience</span></h2>
+                    <p class="desc">
+                        As a beginner in web development, I am gaining practical experience through real-world projects as part of my MERN stack developer course at Bridgeon. I have hands-on experience with HTML, CSS, JavaScript, React, Node.js, and MongoDB. Through self-practice and guided learning, I have created responsive websites, simple CRUD applications, and portfolio pages to strengthen my skills.
+                    </p>
+                </div>
+
+                <div class="resume-detail education">
+                    <h2 class="heading">My <span>Education</span></h2>
+                    <div class="resume-list">
                         <div class="resume-item">
-                        <i  class="fa-brands fa-react"></i>
-                      <span> REACT JS</span>
-                      </div>
+                            <h3>MERN Stack Development</h3>
+                            <p class="year">2025</p>
+                            <p class="componey">Bridgeon</p>
+                        </div>
+                        <div class="resume-item">
+                            <h3>Basic Coding</h3>
+                            <p class="year">2024–2025</p>
+                            <p class="componey">Online Platform</p>
+                        </div>
+                        <div class="resume-item">
+                            <h3>BA Economics</h3>
+                            <p class="year">2019–2022</p>
+                            <p class="componey">Calicut University</p>
+                        </div>
+                    </div>
+                </div>
 
-                          <div class="resume-item">
-                       <i class="fa-brands fa-node-js"></i>
-                      <span> NODE JS</span>
-                      </div>
-                         <div class="resume-item">
-                       <i class="fa-brands fa-node-js"></i>
-                      <span> EXPRESS JS</span>
-                      </div>
-                  
-                      
-                      </div>
-                      
-                    
-                  </div>
-              
-               
-                  <div class="resume-detail about">
-                    <h2 class="heading">about <span>me</span></h2>
-                    <p class="desc">  I'm a self-tought web developer passsionet about building user-friendly websites.
-                      I enjoy learning new technologies and turning idea into real-world web applications.
+                <div class="resume-detail skills">
+                    <h2 class="heading">My <span>Skills</span></h2>
+                    <div class="resume-list">
+                        <div class="resume-item"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+                        <div class="resume-item"><i class="fa-brands fa-css"></i><span>CSS</span></div>
+                        <div class="resume-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                        <div class="resume-item"><i class="fa-brands fa-react"></i><span>React JS</span></div>
+                        <div class="resume-item"><i class="fa-brands fa-node-js"></i><span>Node JS</span></div>
+                        <div class="resume-item"><i class="fa-brands fa-node-js"></i><span>Express JS</span></div>
+                    </div>
+                </div>
+
+                <div class="resume-detail about">
+                    <h2 class="heading">About <span>Me</span></h2>
+                    <p class="desc">
+                        I'm a self-taught web developer passionate about building user-friendly websites. I enjoy learning new technologies and turning ideas into real-world web applications.
                     </p>
                     <div class="resume-list">
-                      <div class="resume-item">
-                      <p>Name<span>Afsath Jamal</span></p>
+                        <div class="resume-item"><p>Name <span>Afsath Jamal</span></p></div>
+                        <div class="resume-item"><p>Gender <span>Female</span></p></div>
+                        <div class="resume-item"><p>Age <span>25 years old</span></p></div>
+                        <div class="resume-item"><p>Status <span>Married</span></p></div>
+                        <div class="resume-item"><p>Place <span>Kerala</span></p></div>
+                        <div class="resume-item"><p>Country <span>India</span></p></div>
+                        <div class="resume-item"><p>Phone <span>(+91) 9526701576</span></p></div>
+                        <div class="resume-item"><p>Email <span>afsathjdeveloper@gmail.com</span></p></div>
                     </div>
-                    <div class="resume-item">
-                      <p>Gender<span>female</span></p>
-                    </div>
-                    <div class="resume-item">
-                      <p>Age<span>25 years old</span></p>
-                    </div>
-                    <div class="resume-item">
-                      <p>status<span>Married</span></p>
-                    </div>
-                    <div class="resume-item">
-                      <p>place<span>kerala</span></p>
-                    </div>
-                    <div class="resume-item">
-                      <p>country<span>India</span></p>
-                    </div>
-                    <div class="resume-item">
-                      <p>phone<span>(+91)9526701576</span></p>
-                    </div>
-                    <div class="resume-item">
-                      <p>Email<span>afsathjdeveloper@gmail.com</span></p>
-                    </div>
-                  </div>
-                  </div>
-                  </div>
-                  
-          </section>
-          <section class="contact active">
-            <div class="contact-container">
-              <div class="contact-box">
-              <h2>Let's work together</h2>
-              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Exercitationem quaerat sunt numquam magnam aliquid deleniti accusantium ea suscipit architecto eius possimus mollitia nemo sint tempore voluptates, quasi quod nesciunt in.</p>
-              <div class="contact-detail">
-                <i class="fa-solid fa-phone"></i>
-                <div class="detail">
-                  <p>phone</p>
-                  <p>(+91)9526701576</p>
                 </div>
-              </div>
-              <div class="contact-detail">
-                <i class="fa-solid fa-envelope"></i>
-                <div class="detail">
-                  <p>Email</p>
-                  <p>afsathjamal01@gmail.com</p>
-                </div>
-              </div>
-               <div class="contact-detail">
-                <i class="fa-solid fa-location-dot"></i>
-                <div class="detail">
-                  <p>Address</p>
-                  <p>Palakkad,Kerala,India</p>
-                </div>
-              </div>
             </div>
-            
+        </div>
+    </section>
+
+    <section class="contact active" id="contact">
+        <div class="contact-container">
             <div class="contact-box">
-              <form action="">
-                <h2 class="heading">Contact  <span>me!</span> </h2>
-                <div class="field-box">
-                  <input type="text" placeholder="Full Name" required>
-                  <input type="Email" placeholder="Email Address" required>
-                  <input type="text" placeholder="Phone Number" required>
-                  <input type="text" placeholder="Email Subject" required>
-                  <textarea name=""id=""placeholder="your Message" required></textarea>
+                <h2>Let's Work Together</h2>
+                <p>Feel free to contact me for web development projects or collaborations.</p>
+
+                <div class="contact-detail">
+                    <i class="fa-solid fa-phone"></i>
+                    <div class="detail">
+                        <p>Phone</p>
+                        <p>(+91) 9526701576</p>
+                    </div>
                 </div>
-                <button type="submit" class="button">Send Message</button>
-
-              </form>
+                <div class="contact-detail">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div class="detail">
+                        <p>Email</p>
+                        <p>afsathjamal01@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div class="detail">
+                        <p>Address</p>
+                        <p>Palakkad, Kerala, India</p>
+                    </div>
+                </div>
             </div>
+
+            <div class="contact-box">
+                <form action="mailto:afsathjamal01@gmail.com" method="post" enctype="text/plain">
+                    <h2 class="heading">Contact <span>Me!</span></h2>
+                    <div class="field-box">
+                        <input type="text" name="name" placeholder="Full Name" required>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                        <input type="tel" name="phone" placeholder="Phone Number">
+                        <input type="text" name="subject" placeholder="Email Subject" required>
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="button">Send Message</button>
+                </form>
             </div>
+        </div>
+    </section>
 
-          </section>
-          <script src="my.js"></script>
-          
-        </body>
+    <section id="blog" aria-label="Blog"></section>
 
-        </html>
+    <script src="my.js"></script>
+</body>
+</html>
