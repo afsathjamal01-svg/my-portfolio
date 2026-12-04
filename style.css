@@ -176,7 +176,7 @@
      border: .01rem solid var(--bg-color);
      background: var(--main-color);
      display: flex;
-     justify-content: center;
+     justify-content: right;
      z-index: 1;
      overflow: hidden;
      max-width: 100%;
