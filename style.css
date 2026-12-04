@@ -170,13 +170,14 @@
 
 
  .left-content .img-item img{
+    
       width: min(32vw, 35rem);
      height: min(32vw, 35rem);
      border-radius: 50%;
      border: .01rem solid var(--bg-color);
      background: var(--main-color);
      display: flex;
-     justify-content: right;
+     justify-content: center;
      z-index: 1;
      overflow: hidden;
      max-width: 100%;
@@ -599,6 +600,7 @@ section {
     .left-content .img-item {
         width: min(70vw, 32rem);
         height: min(70vw, 32rem);
+         
     }
 
     .content .contact {
