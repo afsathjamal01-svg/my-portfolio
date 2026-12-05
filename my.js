@@ -24,13 +24,17 @@ const resumeBtns = document.querySelectorAll('.resume-btn');
 const resumeDetails = document.querySelectorAll('.resume-detail');
 
 resumeBtns.forEach((btn, index) => {
+    btn.setAttribute('aria-pressed', btn.classList.contains('active') ? 'true' : 'false');
+
     btn.addEventListener('click', () => {
-        resumeBtns.forEach((item) => item.classList.remove('active'));
+        resumeBtns.forEach((item) => {
+            item.classList.remove('active');
+            item.setAttribute('aria-pressed', 'false');
+        });
         resumeDetails.forEach((detail) => detail.classList.remove('active'));
 
         btn.classList.add('active');
-        if (resumeDetails[index]) {
-            resumeDetails[index].classList.add('active');
-        }
+        btn.setAttribute('aria-pressed', 'true');
+        resumeDetails[index]?.classList.add('active');
     });
 });
